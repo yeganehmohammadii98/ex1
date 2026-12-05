@@ -1,0 +1,7 @@
+pair,strategy,gold_type,predicted_type,type_correct,claim_correct,explanation_score,note
+pair1,chain_of_thought,methodological_disagreement,methodological_disagreement,yes,yes,4,Finds the key cause (nab-paclitaxel vs paclitaxel); wrongly claims the populations/outcomes differ; misses steroid premedication (not in abstracts)
+pair1,prompt_chain,methodological_disagreement,methodological_disagreement,yes,yes,3,Finds nab-paclitaxel vs paclitaxel; invents a population difference from wording (PD-L1 IC-positive vs PD-L1-positive are the same group); vague
+pair2,chain_of_thought,contradictory_results,effect_size_disagreement,no,yes,3,Claim matches gold; names cycle difference (6 vs up to 9); calls HR 1.01 an effect in the same direction; misses metastatic-volume difference
+pair2,prompt_chain,contradictory_results,effect_size_disagreement,no,yes,2,Claim matches gold; reports HR 0.61 vs 1.01 yet labels it effect size; generic cause (design/population/follow-up) with no specifics
+pair3,chain_of_thought,replication_failure,definition_scope_mismatch,no,partly,2,Mentions capecitabine backbone (a real cause); treats metastatic vs advanced as different populations (synonyms); frames it as ORR vs OS and ignores year order
+pair3,prompt_chain,replication_failure,definition_scope_mismatch,no,partly,2,Wrongly says COIN studied a broader population (it also analysed KRAS wild-type); ORR vs OS framing; no mention of chemotherapy backbone
