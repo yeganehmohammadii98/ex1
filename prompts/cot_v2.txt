@@ -1,0 +1,28 @@
+Below are the abstracts of two papers. Identify the main scientific conflict between them.
+
+PAPER A
+Title: {title_a}
+Year: {year_a}
+Abstract: {abstract_a}
+
+PAPER B
+Title: {title_b}
+Year: {year_b}
+Abstract: {abstract_b}
+
+Think step by step before answering. In the "reasoning" field, work through these steps in order:
+1. State the main claim and result of Paper A in one sentence, including whether the main result is statistically significant.
+2. State the main claim and result of Paper B in one sentence, including whether the main result is statistically significant.
+3. Compare the two studies: population, intervention (including any drug combination and dose), comparator, outcome measure, study design, sample size and publication year.
+4. Decide which conflict type fits, using these rules:
+   - If one study finds a significant effect and the other finds no significant effect (for example a hazard ratio close to 1) for the same question, this is NOT an effect-size disagreement. Effect-size disagreement requires both studies to find an effect in the same direction.
+   - If the later study tests the same intervention in the same kind of patients and does not confirm the earlier result, consider replication_failure.
+   - If a specific difference in methods (for example a different drug combination) most likely explains the opposite results, consider methodological_disagreement.
+   - Use definition_scope_mismatch only if the studies clearly answer different questions (different populations, outcomes or definitions). Treat synonyms such as "metastatic" and "advanced" as the same population.
+   - Otherwise, if the studies simply report opposing findings, use contradictory_results.
+5. Name the chosen type and explain why the closest alternative fits less well.
+
+Then fill in:
+- "conflicting_claim": the main claim on which the papers disagree, as one sentence.
+- "conflict_type": one of the six conflict types.
+- "explanation": two to four sentences explaining the disagreement and its most likely cause.
