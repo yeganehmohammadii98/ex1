@@ -1,0 +1,21 @@
+{
+  "pair_id": "lastname-pair1",
+  "domain": "medicine (oncology - breast cancer)",
+  "paper_a": {
+    "title": "First-line atezolizumab plus nab-paclitaxel for unresectable, locally advanced, or metastatic triple-negative breast cancer: IMpassion130 final overall survival analysis",
+    "authors": "Emens LA, Adams S, Barrios CH, Dieras V, Iwata H, et al.",
+    "year": 2021,
+    "doi_or_url": "https://doi.org/10.1016/j.annonc.2021.05.355"
+  },
+  "paper_b": {
+    "title": "Primary results from IMpassion131, a double-blind, placebo-controlled, randomised phase III trial of first-line paclitaxel with or without atezolizumab for unresectable locally advanced/metastatic triple-negative breast cancer",
+    "authors": "Miles D, Gligorov J, Andre F, Cameron D, Schneeweiss A, Barrios C, et al.",
+    "year": 2021,
+    "doi_or_url": "https://doi.org/10.1016/j.annonc.2021.05.801"
+  },
+  "conflicting_claim": "Adding atezolizumab to first-line taxane chemotherapy improves survival in PD-L1-positive metastatic triple-negative breast cancer.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Abstract and Results (overall survival): in PD-L1 IC-positive patients, atezolizumab + nab-paclitaxel gave median OS 25.4 vs 17.9 months with placebo + nab-paclitaxel (HR 0.67, 95% CI 0.53-0.86), described as a clinically meaningful OS benefit. ITT OS was not statistically significant (HR 0.87, 95% CI 0.75-1.02, P=0.077). Chemotherapy partner: nab-paclitaxel 100 mg/m2 on days 1, 8 and 15 of a 28-day cycle.",
+  "evidence_b": "Results 'Efficacy', Figure 2A: in PD-L1-positive patients, atezolizumab + paclitaxel did not improve investigator-assessed PFS (median 6.0 vs 5.7 months; HR 0.82, 95% CI 0.60-1.12; P=0.20). Figure 3A: final OS in PD-L1-positive patients 22.1 vs 28.3 months (HR 1.11, 95% CI 0.76-1.64). Methods: paclitaxel 90 mg/m2 on days 1, 8 and 15 with dexamethasone premedication; about 98% of patients received steroids. The Discussion lists the paclitaxel backbone, steroid use and population differences as possible reasons, but says the cause remains undefined.",
+  "explanation": "Both trials test the same drug (atezolizumab) in the same population (first-line PD-L1-positive metastatic TNBC), but reach opposite conclusions. The key methodological difference is the chemotherapy partner: IMpassion130 used nab-paclitaxel, which needs no steroid premedication, while IMpassion131 used conventional paclitaxel with dexamethasone, which may dampen the immune response. Differences in patient mix (fewer de novo metastatic cases, more Asian patients) and an unusually good control arm in IMpassion131 may also contribute."
+}

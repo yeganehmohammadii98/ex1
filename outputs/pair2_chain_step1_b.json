@@ -1,0 +1,10 @@
+{
+  "study_design": "randomised, open-label, phase 3",
+  "sample_size": "",
+  "population": "patients with histologically confirmed adenocarcinoma of the prostate and radiologically proven metastatic disease; age older than 18 years; Karnofsky score of at least 70%; life expectancy of at least 3 months; adequate hepatic, haematological, and renal function",
+  "intervention": "ADT (orchiectomy or luteinising hormone-releasing hormone agonists, alone or combined with non-steroidal antiandrogens) in combination with docetaxel (75 mg/m² intravenously on the first day of each 21-day cycle; up to nine cycles)",
+  "comparator": "ADT (orchiectomy or luteinising hormone-releasing hormone agonists, alone or combined with non-steroidal antiandrogens) alone",
+  "primary_outcome": "overall survival",
+  "main_result": "Median overall survival was 58·9 months (95% CI 50·8–69·1) in the group given ADT plus docetaxel and 54·2 months (42·2–not reached) in that given ADT alone (hazard ratio 1·01, 95% CI 0·75–1·36)",
+  "conclusion": "The addition of docetaxel to androgen-deprivation therapy did not significantly improve overall survival in patients with metastatic non-castrate prostate cancer."
+}

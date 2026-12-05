@@ -1,0 +1,14 @@
+Below are structured summaries of two clinical studies that address the same research question. Identify the main scientific conflict between them.
+
+PAPER A ({year_a})
+{summary_a}
+
+PAPER B ({year_b})
+{summary_b}
+
+Compare the two summaries field by field (design, sample size, population, intervention, comparator, outcome, result). Decide whether the papers truly contradict each other or whether a difference between the studies explains the disagreement. Then choose the best-fitting conflict type.
+
+Fill in:
+- "conflicting_claim": the main claim on which the papers disagree, as one sentence.
+- "conflict_type": one of the six conflict types.
+- "explanation": two to four sentences explaining the disagreement and its most likely cause.

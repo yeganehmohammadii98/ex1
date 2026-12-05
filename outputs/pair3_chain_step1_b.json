@@ -1,0 +1,10 @@
+{
+  "study_design": "randomised phase 3",
+  "sample_size": "logistic regression analysis was conducted on 1630 patients",
+  "population": "patients with advanced colorectal cancer who had not received previous chemotherapy",
+  "intervention": "oxaliplatin and fluoropyrimidine chemotherapy (arm A), the same combination plus cetuximab (arm B)",
+  "comparator": "oxaliplatin and fluoropyrimidine chemotherapy (arm A)",
+  "primary_outcome": "overall survival in patients with KRAS wild-type tumours",
+  "main_result": "median survival 17·9 months [IQR 10·3–29·2] in the control group vs 17·0 months [9·4–30·1] in the cetuximab group; HR 1·04, 95% CI 0·87–1·23, p=0·67",
+  "conclusion": "This trial has not confirmed a benefit of addition of cetuximab to oxaliplatin-based chemotherapy in first-line treatment of patients with advanced colorectal cancer."
+}

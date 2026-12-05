@@ -1,0 +1,10 @@
+{
+  "study_design": "randomised phase 3",
+  "sample_size": "N/A",
+  "population": "men with metastatic, hormone-sensitive prostate cancer",
+  "intervention": "ADT plus docetaxel at a dose of 75 mg per square meter of body-surface area every 3 weeks for six cycles",
+  "comparator": "ADT alone",
+  "primary_outcome": "median overall survival",
+  "main_result": "median overall survival was 13.6 months longer with ADT plus docetaxel (57.6 months vs. 44.0 months; hazard ratio for death in the combination group, 0.61; 95% confidence interval [CI], 0.47 to 0.80; P<0.001)",
+  "conclusion": "Six cycles of docetaxel at the beginning of ADT for metastatic prostate cancer resulted in significantly longer overall survival than that with ADT alone."
+}

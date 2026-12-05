@@ -1,0 +1,10 @@
+{
+  "study_design": "randomized",
+  "sample_size": "",
+  "population": "patients with metastatic colorectal cancer",
+  "intervention": "cetuximab (400 mg/m2 initial dose followed by 250 mg/m2/wk) plus FOLFOX-4 (oxaliplatin 85 mg/m2 on day 1, leucovorin 200 mg/m2, fluorouracil as a 400 mg/m2 bolus followed by a 600 mg/m2 infusion during 22 hours on days 1 and 2)",
+  "comparator": "FOLFOX-4 alone",
+  "primary_outcome": "best overall response rate (ORR)",
+  "main_result": "Confirmed ORR for cetuximab plus FOLFOX-4 was 46% vs 36% for FOLFOX-4 alone; odds ratio 1.52; P = 0.064. In patients with KRAS wild-type tumors, ORR was 61% vs 37%; odds ratio 2.54; P = 0.011.",
+  "conclusion": "KRAS mutational status was shown to be a highly predictive selection criterion in relation to the treatment decision regarding the addition of cetuximab to FOLFOX-4 for previously untreated patients with metastatic colorectal cancer."
+}

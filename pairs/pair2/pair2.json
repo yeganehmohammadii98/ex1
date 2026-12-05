@@ -1,0 +1,21 @@
+{
+  "pair_id": "lastname-pair2",
+  "domain": "medicine (oncology - prostate cancer)",
+  "paper_a": {
+    "title": "Chemohormonal Therapy in Metastatic Hormone-Sensitive Prostate Cancer",
+    "authors": "Sweeney CJ, Chen YH, Carducci M, Liu G, Jarrard DF, et al.",
+    "year": 2015,
+    "doi_or_url": "https://doi.org/10.1056/NEJMoa1503747"
+  },
+  "paper_b": {
+    "title": "Androgen-deprivation therapy alone or with docetaxel in non-castrate metastatic prostate cancer (GETUG-AFU 15): a randomised, open-label, phase 3 trial",
+    "authors": "Gravis G, Fizazi K, Joly F, Oudard S, Priou F, et al.",
+    "year": 2013,
+    "doi_or_url": "https://doi.org/10.1016/S1470-2045(12)70560-0"
+  },
+  "conflicting_claim": "Adding docetaxel to androgen-deprivation therapy (ADT) prolongs overall survival in metastatic hormone-sensitive prostate cancer.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Abstract, Results 'Survival' and Figure 1A: median OS 57.6 months with ADT + docetaxel vs 44.0 months with ADT alone (HR 0.61, 95% CI 0.47-0.80, P<0.001). Figure 1B: in high-volume disease, 49.2 vs 32.2 months (HR 0.60, 95% CI 0.45-0.81). Table 1: about 65% of patients had high-volume disease. Methods: docetaxel 75 mg/m2 every 3 weeks for 6 cycles; median follow-up 28.9 months.",
+  "evidence_b": "Abstract (Findings) and Results (overall survival): 385 patients (192 ADT + docetaxel, 193 ADT alone), median follow-up 50 months. Median OS 58.9 months with ADT + docetaxel vs 54.2 months with ADT alone (HR 1.01, 95% CI 0.75-1.36), i.e. no survival benefit. Docetaxel 75 mg/m2 every 3 weeks for up to 9 cycles. Interpretation: docetaxel should not be used as part of first-line treatment for this population.",
+  "explanation": "Two randomised phase 3 trials test the same treatment in the same disease, but CHAARTED finds a large survival gain (13.6 months) while GETUG-AFU 15 finds none. Likely reasons are differences in patient mix (about 65% high-volume disease in CHAARTED vs about 48-52% in GETUG-AFU 15), a smaller and underpowered GETUG-AFU 15 trial, more docetaxel cycles in GETUG-AFU 15 (up to 9 vs 6), and more post-progression docetaxel in the GETUG-AFU 15 control arm. Later pooled analyses suggest the benefit is mainly in high-volume disease, so part of the conflict is a population-scope difference."
+}

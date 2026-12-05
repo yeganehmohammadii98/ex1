@@ -1,0 +1,10 @@
+{
+  "study_design": "double-blind, placebo-controlled, randomised phase III trial",
+  "sample_size": "knot reported",
+  "population": "unresectable locally advanced/metastatic triple-negative breast cancer (aTNBC) patients with no prior systemic therapy or ≤12 months since (neo)adjuvant chemotherapy",
+  "intervention": "atezolizumab 840 mg (days 1, 15) combined with paclitaxel 90 mg/m2 (days 1, 8, 15), every 28 days",
+  "comparator": "placebo combined with paclitaxel 90 mg/m2 (days 1, 8, 15), every 28 days",
+  "primary_outcome": "investigator-assessed progression-free survival (PFS) in the PD-L1-positive population",
+  "main_result": "Adding atezolizumab to paclitaxel did not improve investigator-assessed PFS in the PD-L1-positive population [hazard ratio (HR) 0.82, 95% confidence interval (CI) 0.60-1.12; P = 0.20; median PFS 6.0 months with atezolizumab-paclitaxel versus 5.7 months with placebo-paclitaxel]",
+  "conclusion": "Combining atezolizumab with paclitaxel did not improve PFS or OS versus paclitaxel alone."
+}

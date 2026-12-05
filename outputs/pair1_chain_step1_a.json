@@ -1,0 +1,10 @@
+{
+  "study_design": "randomised phase 3",
+  "sample_size": "",
+  "population": "unresectable, locally advanced, or metastatic triple-negative breast cancer expressing programmed death-ligand 1 (PD-L1) on tumor-infiltrating immune cells (IC)",
+  "intervention": "atezolizumab 840 mg plus nab-paclitaxel 100 mg/m2 (days 1, 8, and 15 of a 28-day cycle)",
+  "comparator": "placebo plus nab-paclitaxel",
+  "primary_outcome": "progression-free survival and overall survival",
+  "main_result": "Median OS in the ITT population was 21.0 months with A þ nP and 18.7 months with P þ nP (stratified HR, 0.87; 95% CI, 0.75-1.02; P ¼ 0.077). In the PD-L1 IC-positive population, median OS was 25.4 months with A þ nP and 17.9 months with P þ nP (stratified HR, 0.67; 95% CI, 0.53-0.86).",
+  "conclusion": "Although the OS benefit in the ITT population was not statistically significant, precluding formal testing, preclinical meaningful OS benefit was observed with A þ nP in PD-L1 IC-positive patients, consistent with prior interim analyses."
+}

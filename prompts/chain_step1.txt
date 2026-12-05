@@ -1,0 +1,15 @@
+Below is the abstract of one clinical study. Extract its key facts. Use only information stated in the text; write "not reported" if something is missing.
+
+Title: {title}
+Year: {year}
+Abstract: {abstract}
+
+Fill in:
+- "study_design": e.g. randomised phase 3, phase 2, open-label, double-blind, meta-analysis.
+- "sample_size": number of patients analysed.
+- "population": who was studied (disease, stage, biomarker status, other key criteria).
+- "intervention": the treatment tested, including the exact drug combination and dose.
+- "comparator": what the intervention was compared against.
+- "primary_outcome": the main outcome measure.
+- "main_result": the key numerical result (e.g. median, hazard ratio, confidence interval, p-value).
+- "conclusion": the authors' conclusion in one sentence.

@@ -1,0 +1,21 @@
+{
+  "pair_id": "lastname-pair3",
+  "domain": "medicine (oncology - colorectal cancer)",
+  "paper_a": {
+    "title": "Fluorouracil, Leucovorin, and Oxaliplatin With and Without Cetuximab in the First-Line Treatment of Metastatic Colorectal Cancer",
+    "authors": "Bokemeyer C, Bondarenko I, Makhson A, Hartmann JT, Aparicio J, et al.",
+    "year": 2009,
+    "doi_or_url": "https://doi.org/10.1200/JCO.2008.20.8397"
+  },
+  "paper_b": {
+    "title": "Addition of cetuximab to oxaliplatin-based first-line combination chemotherapy for treatment of advanced colorectal cancer: results of the randomised phase 3 MRC COIN trial",
+    "authors": "Maughan TS, Adams RA, Smith CG, Meade AM, Seymour MT, et al.",
+    "year": 2011,
+    "doi_or_url": "https://doi.org/10.1016/S0140-6736(11)60613-2"
+  },
+  "conflicting_claim": "Adding cetuximab to first-line oxaliplatin-based chemotherapy improves outcomes in KRAS wild-type metastatic colorectal cancer.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Results 'Efficacy', Table 2 and Figure 3C: in KRAS wild-type patients (n=134), cetuximab + FOLFOX-4 vs FOLFOX-4 gave response rate 61% vs 37% (OR 2.54, 95% CI 1.24-5.23, P=0.011) and lower risk of progression (PFS HR 0.57, 95% CI 0.358-0.907, P=0.0163). Methods: open-label randomised phase II trial (n=337), primary endpoint response rate; the KRAS analysis was a retrospective subgroup analysis.",
+  "evidence_b": "Results and Figure 2A: in KRAS wild-type patients (n=729), cetuximab gave no OS benefit (median 17.9 vs 17.0 months, HR 1.04, 95% CI 0.87-1.23, P=0.67) and no PFS benefit (8.6 vs 8.6 months, HR 0.96, 95% CI 0.82-1.12, P=0.60); response rate rose only modestly (57% vs 64%). Methods/Table 2: phase 3 trial (1630 patients in this comparison); about two thirds received oxaliplatin + capecitabine instead of infusional fluorouracil. The Discussion attributes the lack of benefit mainly to the capecitabine backbone and its toxicity.",
+  "explanation": "OPUS reported that cetuximab added to oxaliplatin-based chemotherapy clearly improves response and progression-free survival in KRAS wild-type patients, but the much larger COIN trial could not reproduce any PFS or OS benefit in the same patient group. OPUS was a small phase II trial with a retrospective KRAS subgroup analysis, so its effect may have been overestimated. COIN mostly used capecitabine instead of infusional fluorouracil, and in COIN's fluorouracil subgroup the PFS effect was closer to OPUS, which suggests the chemotherapy backbone partly explains the failure to replicate."
+}

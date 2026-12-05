@@ -1,0 +1,23 @@
+Below are the abstracts of two papers. Identify the main scientific conflict between them.
+
+PAPER A
+Title: {title_a}
+Year: {year_a}
+Abstract: {abstract_a}
+
+PAPER B
+Title: {title_b}
+Year: {year_b}
+Abstract: {abstract_b}
+
+Think step by step before answering. In the "reasoning" field, work through these steps in order:
+1. State the main claim and result of Paper A in one sentence.
+2. State the main claim and result of Paper B in one sentence.
+3. Compare the two studies: population, intervention (including any drug combination and dose), comparator, outcome measure, study design and sample size. Note every relevant difference.
+4. Decide whether the papers truly contradict each other, or whether the differences from step 3 explain the disagreement.
+5. Go through the conflict types and choose the one that fits best, explaining why the closest alternative fits less well.
+
+Then fill in:
+- "conflicting_claim": the main claim on which the papers disagree, as one sentence.
+- "conflict_type": one of the six conflict types.
+- "explanation": two to four sentences explaining the disagreement and its most likely cause.
