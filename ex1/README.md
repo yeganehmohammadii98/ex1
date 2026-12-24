@@ -62,3 +62,21 @@ Runtime on a laptop CPU/GPU: roughly 1–3 minutes per call, about 20–30 minut
 
 `results.csv` compares each output with the gold label: conflict type (correct / wrong), conflicting claim
 (correct / partly / wrong) and explanation quality (manual score 1–5).
+
+---
+
+# Assignment 2 – Grounding Conflict Detection with RAG
+
+Same pairs, gold labels and LLM. The model now reads passages retrieved from the full papers and cites them. Code, results
+and report are in one notebook: [`../ex2/assignment2.ipynb`](../ex2/assignment2.ipynb).
+
+Pipeline: PyMuPDF → 1000-character chunks with paper, section and page → `nomic-embed-text` → `sqlite-vec` (in memory) →
+top 5 passages per paper → `qwen3:8b` with the chain-of-thought prompt of Assignment 1 and a citation rule.
+Improvement tested: top 10 instead of top 5.
+
+To run it:
+
+1. `ollama pull qwen3:8b` and `ollama pull nomic-embed-text`
+2. `pip install pymupdf sqlite-vec ollama pydantic pandas ipykernel`
+3. Open `ex2/assignment2.ipynb` and run all cells (about 2 minutes on a laptop GPU). The notebook reads the papers, gold labels and
+   prompts from `ex1/`, so keep both folders next to each other.
